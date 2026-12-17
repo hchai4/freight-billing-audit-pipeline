@@ -43,6 +43,13 @@ htmlcov/
 data/*.csv
 data/*.pdf
 data/stress_output/
+
+# PySpark / MLflow local artifacts
+mlflow.db
+mlruns/
+spark-warehouse/
+metastore_db/
+derby.log
 logs/
 target/
 dbt_packages/
