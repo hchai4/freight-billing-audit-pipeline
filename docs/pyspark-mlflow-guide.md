@@ -185,14 +185,14 @@ Reconciliation on the full data (same run, 3.4 s wall time, a simple screen, not
 
 The overbilled count is a plain `billed - expected_cost > 0.01` check. It includes legitimate look-alike rows, so do not compare it with the injected-defect counts.
 
-Write your own results here:
+My own run (`--replicate 25`, 50,000,000 join rows, 2026-12-16, from `spark_results.json`):
 
 | | Sort-merge | Broadcast |
 |---|---|---|
-| Median wall time (s) | | |
-| Shuffle read (MB) | | |
-| Shuffle write (MB) | | |
-| Slowest task (s) and its records | | |
+| Median wall time (s) | 7.25 (runs: 7.79, 7.25, 6.32) | 1.85 (runs: 1.67, 1.91, 1.85) |
+| Shuffle read (MB) | 57.8 | 0 |
+| Shuffle write (MB) | 57.8 | 0 |
+| Slowest task (s) and its records | 5.9 s, 34.0M records (last timed run) | no shuffle stage |
 
 ## Step 6: What you can and cannot claim
 
